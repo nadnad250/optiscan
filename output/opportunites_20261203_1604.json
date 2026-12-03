@@ -1,0 +1,2467 @@
+{
+  "generated_at": "2026-12-03T16:04:59",
+  "count": 101,
+  "opportunities": [
+    {
+      "ticker": "NVDA",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 150 + ACHETER put 150 exp 2026-12-24 (débit ~16.73$)",
+      "score": 100.0,
+      "summary": "NVDA : straddle acheté 150/150 exp 2026-12-24 (21j) — débit 16.73$, risque max 16.73$, POP 64%, EV prudent +10.18$/action, gain max -100% du risque en 21j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 150",
+          "ACHETER put 150"
+        ],
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "credit_par_action": -16.73,
+        "risque_max_par_action": 16.73,
+        "prob_profit": 0.639,
+        "esperance_gain_EV": 11.87,
+        "edge_par_risque": 0.71,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -17.381,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 151.43,
+        "vol_estimee": 0.994,
+        "iv_atm": 0.567,
+        "ev_prudent_apres_frais": 10.177,
+        "greeks": {
+          "delta": 0.1349,
+          "gamma": 0.0218,
+          "theta_jour": -0.6749,
+          "vega": 0.2857
+        }
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 150 + ACHETER put 150 exp 2027-01-15 (débit ~21.80$)",
+      "score": 100.0,
+      "summary": "NVDA : straddle acheté 150/150 exp 2027-01-15 (43j) — débit 21.80$, risque max 21.80$, POP 67%, EV prudent +16.75$/action, gain max -100% du risque en 43j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 150",
+          "ACHETER put 150"
+        ],
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "credit_par_action": -21.8,
+        "risque_max_par_action": 21.8,
+        "prob_profit": 0.67,
+        "esperance_gain_EV": 18.948,
+        "edge_par_risque": 0.869,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -8.488,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 151.43,
+        "vol_estimee": 0.994,
+        "iv_atm": 0.567,
+        "ev_prudent_apres_frais": 16.748,
+        "greeks": {
+          "delta": 0.1694,
+          "gamma": 0.0151,
+          "theta_jour": -0.4665,
+          "vega": 0.4053
+        }
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 425 + ACHETER put 425 exp 2027-01-15 (débit ~50.83$)",
+      "score": 100.0,
+      "summary": "TSLA : straddle acheté 425/425 exp 2027-01-15 (43j) — débit 50.83$, risque max 50.83$, POP 58%, EV prudent +17.76$/action, gain max -100% du risque en 43j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 425",
+          "ACHETER put 425"
+        ],
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "credit_par_action": -50.83,
+        "risque_max_par_action": 50.83,
+        "prob_profit": 0.582,
+        "esperance_gain_EV": 22.862,
+        "edge_par_risque": 0.45,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -8.488,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 426.52,
+        "vol_estimee": 0.634,
+        "iv_atm": 0.458,
+        "ev_prudent_apres_frais": 17.759,
+        "greeks": {
+          "delta": 0.1189,
+          "gamma": 0.0085,
+          "theta_jour": -0.8492,
+          "vega": 1.1551
+        }
+      }
+    },
+    {
+      "ticker": "AMD",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 490 + ACHETER put 490 exp 2027-01-15 (débit ~84.17$)",
+      "score": 100.0,
+      "summary": "AMD : straddle acheté 490/490 exp 2027-01-15 (43j) — débit 84.17$, risque max 84.17$, POP 64%, EV prudent +51.11$/action, gain max -100% du risque en 43j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 490",
+          "ACHETER put 490"
+        ],
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "credit_par_action": -84.17,
+        "risque_max_par_action": 84.17,
+        "prob_profit": 0.644,
+        "esperance_gain_EV": 59.545,
+        "edge_par_risque": 0.707,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -8.488,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 489.09,
+        "vol_estimee": 1.081,
+        "iv_atm": 0.672,
+        "ev_prudent_apres_frais": 51.107,
+        "greeks": {
+          "delta": 0.1544,
+          "gamma": 0.0043,
+          "theta_jour": -1.6435,
+          "vega": 1.3142
+        }
+      }
+    },
+    {
+      "ticker": "SPY",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 739 + ACHETER put 739 exp 2027-01-29 (débit ~36.74$)",
+      "score": 100.0,
+      "summary": "SPY : straddle acheté 739/739 exp 2027-01-29 (57j) — débit 36.74$, risque max 36.74$, POP 62%, EV prudent +18.58$/action, gain max -100% du risque en 57j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 739",
+          "ACHETER put 739"
+        ],
+        "expiry": "2027-01-29",
+        "dte": 57,
+        "credit_par_action": -36.74,
+        "risque_max_par_action": 36.74,
+        "prob_profit": 0.62,
+        "esperance_gain_EV": 22.276,
+        "edge_par_risque": 0.606,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -6.404,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 738.66,
+        "vol_estimee": 0.254,
+        "iv_atm": 0.161,
+        "ev_prudent_apres_frais": 18.582,
+        "greeks": {
+          "delta": 0.0921,
+          "gamma": 0.0107,
+          "theta_jour": -0.5161,
+          "vega": 2.3135
+        }
+      }
+    },
+    {
+      "ticker": "QQQ",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 674 + ACHETER put 674 exp 2027-01-29 (débit ~49.56$)",
+      "score": 100.0,
+      "summary": "QQQ : straddle acheté 674/674 exp 2027-01-29 (57j) — débit 49.56$, risque max 49.56$, POP 63%, EV prudent +27.41$/action, gain max -100% du risque en 57j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 674",
+          "ACHETER put 674"
+        ],
+        "expiry": "2027-01-29",
+        "dte": 57,
+        "credit_par_action": -49.56,
+        "risque_max_par_action": 49.56,
+        "prob_profit": 0.631,
+        "esperance_gain_EV": 32.385,
+        "edge_par_risque": 0.653,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -6.404,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 673.83,
+        "vol_estimee": 0.387,
+        "iv_atm": 0.242,
+        "ev_prudent_apres_frais": 27.409,
+        "greeks": {
+          "delta": 0.0961,
+          "gamma": 0.0077,
+          "theta_jour": -0.7139,
+          "vega": 2.1092
+        }
+      }
+    },
+    {
+      "ticker": "COIN",
+      "kind": "strategie_optimale",
+      "strategy": "VENDRE put 90 + ACHETER put 83 exp 2026-12-11 (crédit ~1.20$)",
+      "score": 100.0,
+      "summary": "COIN : bull put spread 90/83 exp 2026-12-11 (8j) — crédit 1.20$, risque max 5.80$, POP 87%, EV prudent +0.46$/action, gain max 21% du risque en 8j",
+      "details": {
+        "strategie": "bull put spread",
+        "jambes": [
+          "VENDRE put 90",
+          "ACHETER put 83"
+        ],
+        "expiry": "2026-12-11",
+        "dte": 8,
+        "credit_par_action": 1.2,
+        "risque_max_par_action": 5.8,
+        "prob_profit": 0.874,
+        "esperance_gain_EV": 0.598,
+        "edge_par_risque": 0.103,
+        "ratio_gain_risque": 0.206,
+        "rendement_annualise": 9.392,
+        "kelly_pleine": 0.264,
+        "demi_kelly_conseillee": 0.132,
+        "spot": 101.21,
+        "vol_estimee": 0.735,
+        "iv_atm": 0.804,
+        "ev_prudent_apres_frais": 0.458,
+        "greeks": {
+          "delta": 0.097,
+          "gamma": -0.0127,
+          "theta_jour": 0.0954,
+          "vega": -0.021
+        }
+      }
+    },
+    {
+      "ticker": "COIN",
+      "kind": "strategie_optimale",
+      "strategy": "VENDRE put 90 + ACHETER put 85 exp 2026-12-11 (crédit ~0.93$)",
+      "score": 100.0,
+      "summary": "COIN : bull put spread 90/85 exp 2026-12-11 (8j) — crédit 0.93$, risque max 4.07$, POP 87%, EV prudent +0.31$/action, gain max 23% du risque en 8j",
+      "details": {
+        "strategie": "bull put spread",
+        "jambes": [
+          "VENDRE put 90",
+          "ACHETER put 85"
+        ],
+        "expiry": "2026-12-11",
+        "dte": 8,
+        "credit_par_action": 0.93,
+        "risque_max_par_action": 4.07,
+        "prob_profit": 0.869,
+        "esperance_gain_EV": 0.424,
+        "edge_par_risque": 0.104,
+        "ratio_gain_risque": 0.227,
+        "rendement_annualise": 10.357,
+        "kelly_pleine": 0.29,
+        "demi_kelly_conseillee": 0.145,
+        "spot": 101.21,
+        "vol_estimee": 0.735,
+        "iv_atm": 0.804,
+        "ev_prudent_apres_frais": 0.311,
+        "greeks": {
+          "delta": 0.0789,
+          "gamma": -0.0098,
+          "theta_jour": 0.0736,
+          "vega": -0.0162
+        }
+      }
+    },
+    {
+      "ticker": "PBR",
+      "kind": "strategie_optimale",
+      "strategy": "VENDRE put 16 + ACHETER put 15.5 exp 2026-12-24 (crédit ~0.27$)",
+      "score": 100.0,
+      "summary": "PBR : bull put spread 16/15.5 exp 2026-12-24 (21j) — crédit 0.27$, risque max 0.23$, POP 65%, EV prudent +0.05$/action, gain max 113% du risque en 21j",
+      "details": {
+        "strategie": "bull put spread",
+        "jambes": [
+          "VENDRE put 16",
+          "ACHETER put 15.5"
+        ],
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "credit_par_action": 0.27,
+        "risque_max_par_action": 0.23,
+        "prob_profit": 0.651,
+        "esperance_gain_EV": 0.093,
+        "edge_par_risque": 0.397,
+        "ratio_gain_risque": 1.128,
+        "rendement_annualise": 19.6,
+        "kelly_pleine": 0.341,
+        "demi_kelly_conseillee": 0.17,
+        "spot": 16.53,
+        "vol_estimee": 0.467,
+        "iv_atm": 0.589,
+        "ev_prudent_apres_frais": 0.047,
+        "greeks": {
+          "delta": 0.0988,
+          "gamma": -0.0273,
+          "theta_jour": 0.002,
+          "vega": -0.002
+        }
+      }
+    },
+    {
+      "ticker": "RIOT",
+      "kind": "strategie_optimale",
+      "strategy": "VENDRE put 18 + ACHETER put 17 exp 2026-12-24 (crédit ~0.30$)",
+      "score": 100.0,
+      "summary": "RIOT : bull put spread 18/17 exp 2026-12-24 (21j) — crédit 0.30$, risque max 0.70$, POP 78%, EV prudent +0.06$/action, gain max 44% du risque en 21j",
+      "details": {
+        "strategie": "bull put spread",
+        "jambes": [
+          "VENDRE put 18",
+          "ACHETER put 17"
+        ],
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "credit_par_action": 0.3,
+        "risque_max_par_action": 0.7,
+        "prob_profit": 0.783,
+        "esperance_gain_EV": 0.108,
+        "edge_par_risque": 0.155,
+        "ratio_gain_risque": 0.439,
+        "rendement_annualise": 7.628,
+        "kelly_pleine": 0.289,
+        "demi_kelly_conseillee": 0.145,
+        "spot": 21.04,
+        "vol_estimee": 0.818,
+        "iv_atm": 0.838,
+        "ev_prudent_apres_frais": 0.057,
+        "greeks": {
+          "delta": 0.0669,
+          "gamma": -0.0169,
+          "theta_jour": 0.0067,
+          "vega": -0.0035
+        }
+      }
+    },
+    {
+      "ticker": "RIOT",
+      "kind": "strategie_optimale",
+      "strategy": "VENDRE put 18 + ACHETER put 17.5 exp 2026-12-24 (crédit ~0.20$)",
+      "score": 100.0,
+      "summary": "RIOT : bull put spread 18/17.5 exp 2026-12-24 (21j) — crédit 0.20$, risque max 0.30$, POP 77%, EV prudent +0.06$/action, gain max 69% du risque en 21j",
+      "details": {
+        "strategie": "bull put spread",
+        "jambes": [
+          "VENDRE put 18",
+          "ACHETER put 17.5"
+        ],
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "credit_par_action": 0.2,
+        "risque_max_par_action": 0.3,
+        "prob_profit": 0.775,
+        "esperance_gain_EV": 0.096,
+        "edge_par_risque": 0.327,
+        "ratio_gain_risque": 0.695,
+        "rendement_annualise": 12.078,
+        "kelly_pleine": 0.45,
+        "demi_kelly_conseillee": 0.225,
+        "spot": 21.04,
+        "vol_estimee": 0.818,
+        "iv_atm": 0.838,
+        "ev_prudent_apres_frais": 0.056,
+        "greeks": {
+          "delta": 0.0355,
+          "gamma": -0.0084,
+          "theta_jour": 0.0033,
+          "vega": -0.0017
+        }
+      }
+    },
+    {
+      "ticker": "BAC",
+      "kind": "strategie_optimale",
+      "strategy": "VENDRE put 45.5 + ACHETER put 44.5 exp 2026-12-11 (crédit ~0.17$)",
+      "score": 100.0,
+      "summary": "BAC : bull put spread 45.5/44.5 exp 2026-12-11 (8j) — crédit 0.17$, risque max 0.83$, POP 89%, EV prudent +0.05$/action, gain max 20% du risque en 8j",
+      "details": {
+        "strategie": "bull put spread",
+        "jambes": [
+          "VENDRE put 45.5",
+          "ACHETER put 44.5"
+        ],
+        "expiry": "2026-12-11",
+        "dte": 8,
+        "credit_par_action": 0.17,
+        "risque_max_par_action": 0.83,
+        "prob_profit": 0.887,
+        "esperance_gain_EV": 0.09,
+        "edge_par_risque": 0.109,
+        "ratio_gain_risque": 0.205,
+        "rendement_annualise": 9.345,
+        "kelly_pleine": 0.335,
+        "demi_kelly_conseillee": 0.168,
+        "spot": 47.54,
+        "vol_estimee": 0.262,
+        "iv_atm": 0.284,
+        "ev_prudent_apres_frais": 0.053,
+        "greeks": {
+          "delta": 0.0794,
+          "gamma": -0.0614,
+          "theta_jour": 0.0126,
+          "vega": -0.008
+        }
+      }
+    },
+    {
+      "ticker": "BAC",
+      "kind": "strategie_optimale",
+      "strategy": "VENDRE put 45.5 + ACHETER put 45 exp 2026-12-11 (crédit ~0.10$)",
+      "score": 100.0,
+      "summary": "BAC : bull put spread 45.5/45 exp 2026-12-11 (8j) — crédit 0.10$, risque max 0.40$, POP 88%, EV prudent +0.02$/action, gain max 25% du risque en 8j",
+      "details": {
+        "strategie": "bull put spread",
+        "jambes": [
+          "VENDRE put 45.5",
+          "ACHETER put 45"
+        ],
+        "expiry": "2026-12-11",
+        "dte": 8,
+        "credit_par_action": 0.1,
+        "risque_max_par_action": 0.4,
+        "prob_profit": 0.879,
+        "esperance_gain_EV": 0.05,
+        "edge_par_risque": 0.124,
+        "ratio_gain_risque": 0.25,
+        "rendement_annualise": 11.406,
+        "kelly_pleine": 0.396,
+        "demi_kelly_conseillee": 0.198,
+        "spot": 47.54,
+        "vol_estimee": 0.262,
+        "iv_atm": 0.284,
+        "ev_prudent_apres_frais": 0.02,
+        "greeks": {
+          "delta": 0.0476,
+          "gamma": -0.0339,
+          "theta_jour": 0.0069,
+          "vega": -0.0044
+        }
+      }
+    },
+    {
+      "ticker": "INTC",
+      "kind": "achat_call",
+      "strategy": "ACHETER call 67 exp 2026-12-24 @ ~2.35$ (235$/contrat, perte max = la prime)",
+      "score": 97.4,
+      "summary": "INTC : 4/4 signaux hausse convergents (flux +47%, momentum +8.6%, RSI 48, skew +0.70) → call 67 (21j) @ 2.35$ — si mouvement 1σ (21.2%) : +313% sur la prime",
+      "details": {
+        "sens": "HAUSSE",
+        "side": "call",
+        "strike": 67.0,
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "prime_par_action": 2.35,
+        "cout_par_contrat": 235,
+        "delta": 0.39,
+        "breakeven": 69.36,
+        "mouvement_necessaire": 0.095,
+        "mouvement_attendu_1sigma": 0.212,
+        "gain_si_mouvement_1sigma": 3.13,
+        "prob_profit_a_echeance": 0.3,
+        "score_direction": 0.66,
+        "signaux": {
+          "direction": 0.6560192313178593,
+          "flux": 0.47,
+          "momentum_20j": 0.086,
+          "rsi": 48.0,
+          "breakout": 1.0,
+          "skew": 0.7
+        },
+        "iv_contrat": 0.616,
+        "vol_realisee": 1.026,
+        "spot": 63.31
+      }
+    },
+    {
+      "ticker": "VALE",
+      "kind": "skew_inverse",
+      "strategy": "Signal rare : spéculation haussière agressive — surveiller un squeeze / call spreads",
+      "score": 95.0,
+      "summary": "VALE : skew INVERSÉ, calls +5% à 61% plus chers que puts -5% à 48% (-12.5 pts) — demande haussière anormale",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "put_iv": 0.4844,
+        "call_iv": 0.6094,
+        "skew_pts": -12.5
+      }
+    },
+    {
+      "ticker": "MARA",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put MARA 5.5 exp 2026-12-24 @ ~0.40$ (capital requis 550$)",
+      "score": 91.0,
+      "summary": "MARA : put 5.5 (21j, delta 0.3) rapporte ~117% annualisé, prob. de profit ~60%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 5.5,
+        "mid": 0.4,
+        "bid_vente": 0.38,
+        "commission_incluse": 1.0,
+        "delta": 0.3,
+        "annual_yield": 1.169,
+        "prob_profit": 0.6,
+        "capital_requis": 550,
+        "greeks": {
+          "delta": 0.3015,
+          "gamma": -0.2053,
+          "theta_jour": 0.0138
+        }
+      }
+    },
+    {
+      "ticker": "MARA",
+      "kind": "skew_peur",
+      "strategy": "Vendre des put spreads (la protection est surpayée) ou prudence sur le titre",
+      "score": 90.8,
+      "summary": "MARA : skew extrême, puts -5% à 122% vs calls +5% à 86% (+36.3 pts) — le marché paie très cher la peur",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "put_iv": 1.2188,
+        "call_iv": 0.8555,
+        "skew_pts": 36.3
+      }
+    },
+    {
+      "ticker": "COIN",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put COIN 95 exp 2026-12-24 @ ~5.97$ (capital requis 9,500$)",
+      "score": 89.8,
+      "summary": "COIN : put 95 (21j, delta 0.34) rapporte ~104% annualisé, prob. de profit ~58%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 95.0,
+        "mid": 5.97,
+        "bid_vente": 5.7,
+        "commission_incluse": 1.0,
+        "delta": 0.34,
+        "annual_yield": 1.041,
+        "prob_profit": 0.58,
+        "capital_requis": 9500,
+        "greeks": {
+          "delta": 0.3405,
+          "gamma": -0.0166,
+          "theta_jour": 0.1881
+        }
+      }
+    },
+    {
+      "ticker": "SNAP",
+      "kind": "achat_call",
+      "strategy": "ACHETER call 6 exp 2026-12-24 @ ~0.19$ (19$/contrat, perte max = la prime)",
+      "score": 89.0,
+      "summary": "SNAP : 3/4 signaux hausse convergents (flux +80%, momentum -4.1%, RSI 54, skew +0.63) → call 6 (21j) @ 0.19$ — si mouvement 1σ (20.0%) : +325% sur la prime",
+      "details": {
+        "sens": "HAUSSE",
+        "side": "call",
+        "strike": 6.0,
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "prime_par_action": 0.19,
+        "cout_par_contrat": 19,
+        "delta": 0.38,
+        "breakeven": 6.19,
+        "mouvement_necessaire": 0.091,
+        "mouvement_attendu_1sigma": 0.2,
+        "gain_si_mouvement_1sigma": 3.25,
+        "prob_profit_a_echeance": 0.3,
+        "score_direction": 0.45,
+        "signaux": {
+          "direction": 0.4515418572879135,
+          "flux": 0.8,
+          "momentum_20j": -0.041,
+          "rsi": 54.0,
+          "breakout": 0.62,
+          "skew": 0.63
+        },
+        "iv_contrat": 0.574,
+        "vol_realisee": 0.993,
+        "spot": 5.68
+      }
+    },
+    {
+      "ticker": "RIOT",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put RIOT 20 exp 2026-12-24 @ ~1.41$ (capital requis 2,000$)",
+      "score": 88.0,
+      "summary": "RIOT : put 20 (21j, delta 0.36) rapporte ~114% annualisé, prob. de profit ~55%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 20.0,
+        "mid": 1.41,
+        "bid_vente": 1.32,
+        "commission_incluse": 1.0,
+        "delta": 0.36,
+        "annual_yield": 1.138,
+        "prob_profit": 0.55,
+        "capital_requis": 2000,
+        "greeks": {
+          "delta": 0.3638,
+          "gamma": -0.0792,
+          "theta_jour": 0.0413
+        }
+      }
+    },
+    {
+      "ticker": "AMD",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put AMD 470 exp 2026-12-24 @ ~26.85$ (capital requis 47,000$)",
+      "score": 85.4,
+      "summary": "AMD : put 470 (21j, delta 0.37) rapporte ~95% annualisé, prob. de profit ~56%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 470.0,
+        "mid": 26.85,
+        "bid_vente": 25.8,
+        "commission_incluse": 1.0,
+        "delta": 0.37,
+        "annual_yield": 0.954,
+        "prob_profit": 0.56,
+        "capital_requis": 47000,
+        "greeks": {
+          "delta": 0.373,
+          "gamma": -0.0043,
+          "theta_jour": 0.7767
+        }
+      }
+    },
+    {
+      "ticker": "PLTR",
+      "kind": "achat_call",
+      "strategy": "ACHETER call 200 exp 2026-12-24 @ ~2.91$ (291$/contrat, perte max = la prime)",
+      "score": 83.4,
+      "summary": "PLTR : 4/4 signaux hausse convergents (flux +24%, momentum +7.0%, RSI 58, skew +0.28) → call 200 (21j) @ 2.91$ — si mouvement 1σ (15.6%) : +322% sur la prime",
+      "details": {
+        "sens": "HAUSSE",
+        "side": "call",
+        "strike": 200.0,
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "prime_par_action": 2.91,
+        "cout_par_contrat": 291,
+        "delta": 0.25,
+        "breakeven": 202.91,
+        "mouvement_necessaire": 0.105,
+        "mouvement_attendu_1sigma": 0.156,
+        "gain_si_mouvement_1sigma": 3.22,
+        "prob_profit_a_echeance": 0.24,
+        "score_direction": 0.47,
+        "signaux": {
+          "direction": 0.46599011567573634,
+          "flux": 0.24,
+          "momentum_20j": 0.07,
+          "rsi": 58.0,
+          "breakout": 0.99,
+          "skew": 0.28
+        },
+        "iv_contrat": 0.477,
+        "vol_realisee": 0.752,
+        "spot": 183.67
+      }
+    },
+    {
+      "ticker": "INTC",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put INTC 61 exp 2026-12-24 @ ~3.38$ (capital requis 6,100$)",
+      "score": 83.2,
+      "summary": "INTC : put 61 (21j, delta 0.38) rapporte ~92% annualisé, prob. de profit ~56%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 61.0,
+        "mid": 3.38,
+        "bid_vente": 3.25,
+        "commission_incluse": 1.0,
+        "delta": 0.38,
+        "annual_yield": 0.923,
+        "prob_profit": 0.56,
+        "capital_requis": 6100,
+        "greeks": {
+          "delta": 0.3765,
+          "gamma": -0.0343,
+          "theta_jour": 0.0968
+        }
+      }
+    },
+    {
+      "ticker": "SNAP",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 6 + ACHETER put 6 exp 2027-01-15 (débit ~0.96$)",
+      "score": 79.4,
+      "summary": "SNAP : straddle acheté 6/6 exp 2027-01-15 (43j) — débit 0.96$, risque max 0.96$, POP 59%, EV prudent +0.27$/action, gain max -100% du risque en 43j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 6",
+          "ACHETER put 6"
+        ],
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "credit_par_action": -0.96,
+        "risque_max_par_action": 0.96,
+        "prob_profit": 0.588,
+        "esperance_gain_EV": 0.382,
+        "edge_par_risque": 0.398,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -8.488,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 5.68,
+        "vol_estimee": 0.832,
+        "iv_atm": 0.59,
+        "ev_prudent_apres_frais": 0.266,
+        "greeks": {
+          "delta": -0.0269,
+          "gamma": 0.4922,
+          "theta_jour": -0.0148,
+          "vega": 0.0155
+        }
+      }
+    },
+    {
+      "ticker": "RIOT",
+      "kind": "achat_call",
+      "strategy": "ACHETER call 22 exp 2026-12-24 @ ~1.00$ (100$/contrat, perte max = la prime)",
+      "score": 79.1,
+      "summary": "RIOT : 4/4 signaux hausse convergents (flux +15%, momentum +36.9%, RSI 67, skew +1.00) → call 22 (21j) @ 1.00$ — si mouvement 1σ (19.6%) : +215% sur la prime",
+      "details": {
+        "sens": "HAUSSE",
+        "side": "call",
+        "strike": 22.0,
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "prime_par_action": 1.0,
+        "cout_par_contrat": 100,
+        "delta": 0.43,
+        "breakeven": 23.0,
+        "mouvement_necessaire": 0.094,
+        "mouvement_attendu_1sigma": 0.196,
+        "gain_si_mouvement_1sigma": 2.15,
+        "prob_profit_a_echeance": 0.29,
+        "score_direction": 0.7,
+        "signaux": {
+          "direction": 0.7012890386330906,
+          "flux": 0.15,
+          "momentum_20j": 0.369,
+          "rsi": 67.0,
+          "breakout": 1.0,
+          "skew": 1.0
+        },
+        "iv_contrat": 0.682,
+        "vol_realisee": 0.805,
+        "spot": 21.04
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put NVDA 145 exp 2026-12-24 @ ~6.50$ (capital requis 14,500$)",
+      "score": 74.4,
+      "summary": "NVDA : put 145 (21j, delta 0.35) rapporte ~77% annualisé, prob. de profit ~59%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 145.0,
+        "mid": 6.5,
+        "bid_vente": 6.45,
+        "commission_incluse": 1.0,
+        "delta": 0.35,
+        "annual_yield": 0.772,
+        "prob_profit": 0.59,
+        "capital_requis": 14500,
+        "greeks": {
+          "delta": 0.3546,
+          "gamma": -0.0158,
+          "theta_jour": 0.2016
+        }
+      }
+    },
+    {
+      "ticker": "INTC",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 62.5 + ACHETER put 62.5 exp 2027-01-15 (débit ~10.98$)",
+      "score": 70.7,
+      "summary": "INTC : straddle acheté 62.5/62.5 exp 2027-01-15 (43j) — débit 10.98$, risque max 10.98$, POP 56%, EV prudent +3.04$/action, gain max -100% du risque en 43j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 62.5",
+          "ACHETER put 62.5"
+        ],
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "credit_par_action": -10.98,
+        "risque_max_par_action": 10.98,
+        "prob_profit": 0.559,
+        "esperance_gain_EV": 4.162,
+        "edge_par_risque": 0.379,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -8.488,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 63.31,
+        "vol_estimee": 0.883,
+        "iv_atm": 0.667,
+        "ev_prudent_apres_frais": 3.044,
+        "greeks": {
+          "delta": 0.1675,
+          "gamma": 0.0407,
+          "theta_jour": -0.1735,
+          "vega": 0.1695
+        }
+      }
+    },
+    {
+      "ticker": "RIVN",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put RIVN 11.5 exp 2026-12-24 @ ~0.58$ (capital requis 1,150$)",
+      "score": 70.7,
+      "summary": "RIVN : put 11.5 (21j, delta 0.33) rapporte ~71% annualisé, prob. de profit ~60%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 11.5,
+        "mid": 0.58,
+        "bid_vente": 0.48,
+        "commission_incluse": 1.0,
+        "delta": 0.33,
+        "annual_yield": 0.71,
+        "prob_profit": 0.6,
+        "capital_requis": 1150,
+        "greeks": {
+          "delta": 0.3303,
+          "gamma": -0.1592,
+          "theta_jour": 0.0191
+        }
+      }
+    },
+    {
+      "ticker": "QQQ",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : put 664 exp 2026-12-18",
+      "score": 70.3,
+      "summary": "QQQ : volume 3,447 vs OI 247 (x14.0) sur put 664 (-1.5% du spot), ~3.91M$ de prime — flux baissier (ou couverture)",
+      "details": {
+        "expiry": "2026-12-18",
+        "dte": 15,
+        "side": "put",
+        "strike": 664.0,
+        "volume": 3447,
+        "open_interest": 247,
+        "ratio_vol_oi": 13.96,
+        "premium_flow_usd": 3908897
+      }
+    },
+    {
+      "ticker": "QQQ",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : put 660 exp 2026-12-08",
+      "score": 70.0,
+      "summary": "QQQ : volume 8,283 vs OI 574 (x14.4) sur put 660 (-2.1% du spot), ~3.31M$ de prime — flux baissier (ou couverture)",
+      "details": {
+        "expiry": "2026-12-08",
+        "dte": 5,
+        "side": "put",
+        "strike": 660.0,
+        "volume": 8283,
+        "open_interest": 574,
+        "ratio_vol_oi": 14.43,
+        "premium_flow_usd": 3313200
+      }
+    },
+    {
+      "ticker": "VALE",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 10 + ACHETER put 10 exp 2027-01-15 (débit ~1.04$)",
+      "score": 69.3,
+      "summary": "VALE : straddle acheté 10/10 exp 2027-01-15 (43j) — débit 1.04$, risque max 1.04$, POP 55%, EV prudent +0.27$/action, gain max -100% du risque en 43j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 10",
+          "ACHETER put 10"
+        ],
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "credit_par_action": -1.04,
+        "risque_max_par_action": 1.04,
+        "prob_profit": 0.555,
+        "esperance_gain_EV": 0.396,
+        "edge_par_risque": 0.38,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -8.488,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 10.23,
+        "vol_estimee": 0.513,
+        "iv_atm": 0.552,
+        "ev_prudent_apres_frais": 0.272,
+        "greeks": {
+          "delta": 0.1974,
+          "gamma": 0.4288,
+          "theta_jour": -0.0163,
+          "vega": 0.0272
+        }
+      }
+    },
+    {
+      "ticker": "PFE",
+      "kind": "achat_put",
+      "strategy": "ACHETER put 28 exp 2026-12-24 @ ~0.54$ (54$/contrat, perte max = la prime)",
+      "score": 66.8,
+      "summary": "PFE : 4/4 signaux baisse convergents (flux -36%, momentum -7.5%, RSI 44, skew -1.00) → put 28 (21j) @ 0.54$ — si mouvement 1σ (6.2%) : +207% sur la prime",
+      "details": {
+        "sens": "BAISSE",
+        "side": "put",
+        "strike": 28.0,
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "prime_par_action": 0.54,
+        "cout_par_contrat": 54,
+        "delta": 0.45,
+        "breakeven": 27.45,
+        "mouvement_necessaire": -0.022,
+        "mouvement_attendu_1sigma": -0.062,
+        "gain_si_mouvement_1sigma": 2.07,
+        "prob_profit_a_echeance": 0.37,
+        "score_direction": -0.53,
+        "signaux": {
+          "direction": -0.5262552651138053,
+          "flux": -0.36,
+          "momentum_20j": -0.075,
+          "rsi": 44.0,
+          "breakout": -0.34,
+          "skew": -1.0
+        },
+        "iv_contrat": 0.229,
+        "vol_realisee": 0.229,
+        "spot": 28.08
+      }
+    },
+    {
+      "ticker": "PBR",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put PBR 16 exp 2026-12-24 @ ~0.68$ (capital requis 1,600$)",
+      "score": 66.4,
+      "summary": "PBR : put 16 (21j, delta 0.37) rapporte ~67% annualisé, prob. de profit ~57%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 16.0,
+        "mid": 0.68,
+        "bid_vente": 0.63,
+        "commission_incluse": 1.0,
+        "delta": 0.37,
+        "annual_yield": 0.674,
+        "prob_profit": 0.57,
+        "capital_requis": 1600,
+        "greeks": {
+          "delta": 0.3724,
+          "gamma": -0.1653,
+          "theta_jour": 0.0198
+        }
+      }
+    },
+    {
+      "ticker": "PFE",
+      "kind": "skew_inverse",
+      "strategy": "Signal rare : spéculation haussière agressive — surveiller un squeeze / call spreads",
+      "score": 66.1,
+      "summary": "PFE : skew INVERSÉ, calls +5% à 32% plus chers que puts -5% à 26% (-5.3 pts) — demande haussière anormale",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "put_iv": 0.2647,
+        "call_iv": 0.3174,
+        "skew_pts": -5.3
+      }
+    },
+    {
+      "ticker": "BAC",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : call 39 exp 2027-01-15",
+      "score": 65.6,
+      "summary": "BAC : volume 1,132 vs OI 100 (x11.3) sur call 39 (-18.0% du spot), ~2.46M$ de prime — flux haussier",
+      "details": {
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "side": "call",
+        "strike": 39.0,
+        "volume": 1132,
+        "open_interest": 100,
+        "ratio_vol_oi": 11.32,
+        "premium_flow_usd": 2456440
+      }
+    },
+    {
+      "ticker": "RIOT",
+      "kind": "skew_peur",
+      "strategy": "Vendre des put spreads (la protection est surpayée) ou prudence sur le titre",
+      "score": 64.5,
+      "summary": "RIOT : skew extrême, puts -5% à 94% vs calls +5% à 68% (+25.8 pts) — le marché paie très cher la peur",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "put_iv": 0.9395,
+        "call_iv": 0.6816,
+        "skew_pts": 25.8
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "kind": "options_bon_marche",
+      "strategy": "Achat d'options pas chères : calls/puts longs ou straddle",
+      "score": 63.5,
+      "summary": "NVDA : IV 57% sous la vol réalisée 128% (ratio x0.44) — le marché sous-estime le mouvement",
+      "details": {
+        "iv_atm": 0.5668,
+        "rv_20d": 1.2783,
+        "ratio": 0.44
+      }
+    },
+    {
+      "ticker": "COIN",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : put 95 exp 2026-12-24",
+      "score": 62.6,
+      "summary": "COIN : volume 1,557 vs OI 129 (x12.1) sur put 95 (-6.1% du spot), ~0.97M$ de prime — flux baissier (ou couverture)",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "side": "put",
+        "strike": 95.0,
+        "volume": 1557,
+        "open_interest": 129,
+        "ratio_vol_oi": 12.07,
+        "premium_flow_usd": 965340
+      }
+    },
+    {
+      "ticker": "BAC",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : put 45.5 exp 2026-12-11",
+      "score": 61.9,
+      "summary": "BAC : volume 2,939 vs OI 148 (x19.9) sur put 45.5 (-4.3% du spot), ~0.10M$ de prime — flux baissier (ou couverture)",
+      "details": {
+        "expiry": "2026-12-11",
+        "dte": 8,
+        "side": "put",
+        "strike": 45.5,
+        "volume": 2939,
+        "open_interest": 148,
+        "ratio_vol_oi": 19.86,
+        "premium_flow_usd": 102864
+      }
+    },
+    {
+      "ticker": "BAC",
+      "kind": "achat_put",
+      "strategy": "ACHETER put 47 exp 2026-12-24 @ ~1.17$ (116$/contrat, perte max = la prime)",
+      "score": 61.4,
+      "summary": "BAC : 3/4 signaux baisse convergents (flux -59%, momentum -7.9%, RSI 35, skew +0.23) → put 47 (21j) @ 1.17$ — si mouvement 1σ (6.3%) : +110% sur la prime",
+      "details": {
+        "sens": "BAISSE",
+        "side": "put",
+        "strike": 47.0,
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "prime_par_action": 1.17,
+        "cout_par_contrat": 116,
+        "delta": 0.41,
+        "breakeven": 45.84,
+        "mouvement_necessaire": -0.036,
+        "mouvement_attendu_1sigma": -0.063,
+        "gain_si_mouvement_1sigma": 1.1,
+        "prob_profit_a_echeance": 0.29,
+        "score_direction": -0.45,
+        "signaux": {
+          "direction": -0.4484777998158984,
+          "flux": -0.59,
+          "momentum_20j": -0.079,
+          "rsi": 35.0,
+          "breakout": -0.75,
+          "skew": 0.23
+        },
+        "iv_contrat": 0.323,
+        "vol_realisee": 0.247,
+        "spot": 47.54
+      }
+    },
+    {
+      "ticker": "COIN",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : put 90 exp 2026-12-24",
+      "score": 61.2,
+      "summary": "COIN : volume 1,713 vs OI 144 (x11.9) sur put 90 (-11.1% du spot), ~0.71M$ de prime — flux baissier (ou couverture)",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "side": "put",
+        "strike": 90.0,
+        "volume": 1713,
+        "open_interest": 144,
+        "ratio_vol_oi": 11.9,
+        "premium_flow_usd": 710895
+      }
+    },
+    {
+      "ticker": "TLRY",
+      "kind": "prime_riche",
+      "strategy": "Vente de prime : put cash-secured, covered call ou iron condor",
+      "score": 60.6,
+      "summary": "TLRY : IV 121% vs vol réalisée 68% (ratio x1.78) — les options sont chères, avantage au vendeur",
+      "details": {
+        "iv_atm": 1.2109,
+        "rv_20d": 0.6816,
+        "ratio": 1.78
+      }
+    },
+    {
+      "ticker": "SOFI",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put SOFI 13 exp 2026-12-24 @ ~0.43$ (capital requis 1,300$)",
+      "score": 60.2,
+      "summary": "SOFI : put 13 (21j, delta 0.32) rapporte ~54% annualisé, prob. de profit ~63%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 13.0,
+        "mid": 0.43,
+        "bid_vente": 0.41,
+        "commission_incluse": 1.0,
+        "delta": 0.32,
+        "annual_yield": 0.535,
+        "prob_profit": 0.63,
+        "capital_requis": 1300,
+        "greeks": {
+          "delta": 0.3235,
+          "gamma": -0.2029,
+          "theta_jour": 0.0146
+        }
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put TSLA 415 exp 2026-12-24 @ ~13.88$ (capital requis 41,500$)",
+      "score": 59.6,
+      "summary": "TSLA : put 415 (21j, delta 0.37) rapporte ~57% annualisé, prob. de profit ~58%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 415.0,
+        "mid": 13.88,
+        "bid_vente": 13.6,
+        "commission_incluse": 1.0,
+        "delta": 0.37,
+        "annual_yield": 0.569,
+        "prob_profit": 0.58,
+        "capital_requis": 41500,
+        "greeks": {
+          "delta": 0.3737,
+          "gamma": -0.0079,
+          "theta_jour": 0.4129
+        }
+      }
+    },
+    {
+      "ticker": "AMD",
+      "kind": "options_bon_marche",
+      "strategy": "Achat d'options pas chères : calls/puts longs ou straddle",
+      "score": 59.3,
+      "summary": "AMD : IV 67% sous la vol réalisée 135% (ratio x0.50) — le marché sous-estime le mouvement",
+      "details": {
+        "iv_atm": 0.6716,
+        "rv_20d": 1.3539,
+        "ratio": 0.5
+      }
+    },
+    {
+      "ticker": "QQQ",
+      "kind": "options_bon_marche",
+      "strategy": "Achat d'options pas chères : calls/puts longs ou straddle",
+      "score": 58.9,
+      "summary": "QQQ : IV 24% sous la vol réalisée 48% (ratio x0.50) — le marché sous-estime le mouvement",
+      "details": {
+        "iv_atm": 0.2423,
+        "rv_20d": 0.4835,
+        "ratio": 0.5
+      }
+    },
+    {
+      "ticker": "PLTR",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put PLTR 175 exp 2026-12-24 @ ~5.15$ (capital requis 17,500$)",
+      "score": 58.1,
+      "summary": "PLTR : put 175 (21j, delta 0.31) rapporte ~50% annualisé, prob. de profit ~64%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 175.0,
+        "mid": 5.15,
+        "bid_vente": 5.0,
+        "commission_incluse": 1.0,
+        "delta": 0.31,
+        "annual_yield": 0.496,
+        "prob_profit": 0.64,
+        "capital_requis": 17500,
+        "greeks": {
+          "delta": 0.3146,
+          "gamma": -0.016,
+          "theta_jour": 0.1793
+        }
+      }
+    },
+    {
+      "ticker": "SPY",
+      "kind": "options_bon_marche",
+      "strategy": "Achat d'options pas chères : calls/puts longs ou straddle",
+      "score": 58.1,
+      "summary": "SPY : IV 16% sous la vol réalisée 32% (ratio x0.51) — le marché sous-estime le mouvement",
+      "details": {
+        "iv_atm": 0.1613,
+        "rv_20d": 0.3154,
+        "ratio": 0.51
+      }
+    },
+    {
+      "ticker": "SPY",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : put 728 exp 2026-12-18",
+      "score": 57.6,
+      "summary": "SPY : volume 10,482 vs OI 2,478 (x4.2) sur put 728 (-1.4% du spot), ~7.64M$ de prime — flux baissier (ou couverture)",
+      "details": {
+        "expiry": "2026-12-18",
+        "dte": 15,
+        "side": "put",
+        "strike": 728.0,
+        "volume": 10482,
+        "open_interest": 2478,
+        "ratio_vol_oi": 4.23,
+        "premium_flow_usd": 7641378
+      }
+    },
+    {
+      "ticker": "META",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put META 620 exp 2026-12-24 @ ~19.02$ (capital requis 62,000$)",
+      "score": 56.1,
+      "summary": "META : put 620 (21j, delta 0.38) rapporte ~52% annualisé, prob. de profit ~58%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 620.0,
+        "mid": 19.02,
+        "bid_vente": 18.5,
+        "commission_incluse": 1.0,
+        "delta": 0.38,
+        "annual_yield": 0.518,
+        "prob_profit": 0.58,
+        "capital_requis": 62000,
+        "greeks": {
+          "delta": 0.3768,
+          "gamma": -0.0058,
+          "theta_jour": 0.5637
+        }
+      }
+    },
+    {
+      "ticker": "VALE",
+      "kind": "achat_put",
+      "strategy": "ACHETER put 10 exp 2026-12-24 @ ~0.28$ (27$/contrat, perte max = la prime)",
+      "score": 55.0,
+      "summary": "VALE : 3/4 signaux baisse convergents (flux -72%, momentum -10.5%, RSI 40, skew +0.66) → put 10 (21j) @ 0.28$ — si mouvement 1σ (12.3%) : +273% sur la prime",
+      "details": {
+        "sens": "BAISSE",
+        "side": "put",
+        "strike": 10.0,
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "prime_par_action": 0.28,
+        "cout_par_contrat": 27,
+        "delta": 0.39,
+        "breakeven": 9.72,
+        "mouvement_necessaire": -0.05,
+        "mouvement_attendu_1sigma": -0.123,
+        "gain_si_mouvement_1sigma": 2.73,
+        "prob_profit_a_echeance": 0.36,
+        "score_direction": -0.36,
+        "signaux": {
+          "direction": -0.35764958693308246,
+          "flux": -0.72,
+          "momentum_20j": -0.105,
+          "rsi": 40.0,
+          "breakout": -0.33,
+          "skew": 0.66
+        },
+        "iv_contrat": 0.494,
+        "vol_realisee": 0.488,
+        "spot": 10.23
+      }
+    },
+    {
+      "ticker": "AAL",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put AAL 12 exp 2026-12-24 @ ~0.34$ (capital requis 1,200$)",
+      "score": 54.2,
+      "summary": "AAL : put 12 (21j, delta 0.33) rapporte ~45% annualisé, prob. de profit ~63%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 12.0,
+        "mid": 0.34,
+        "bid_vente": 0.32,
+        "commission_incluse": 1.0,
+        "delta": 0.33,
+        "annual_yield": 0.449,
+        "prob_profit": 0.63,
+        "capital_requis": 1200,
+        "greeks": {
+          "delta": 0.3257,
+          "gamma": -0.2444,
+          "theta_jour": 0.0121
+        }
+      }
+    },
+    {
+      "ticker": "PLTR",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 185 + ACHETER put 185 exp 2027-01-15 (débit ~24.43$)",
+      "score": 53.0,
+      "summary": "PLTR : straddle acheté 185/185 exp 2027-01-15 (43j) — débit 24.43$, risque max 24.43$, POP 55%, EV prudent +5.74$/action, gain max -100% du risque en 43j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 185",
+          "ACHETER put 185"
+        ],
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "credit_par_action": -24.43,
+        "risque_max_par_action": 24.43,
+        "prob_profit": 0.553,
+        "esperance_gain_EV": 8.203,
+        "edge_par_risque": 0.336,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -8.488,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 183.67,
+        "vol_estimee": 0.649,
+        "iv_atm": 0.495,
+        "ev_prudent_apres_frais": 5.741,
+        "greeks": {
+          "delta": 0.0818,
+          "gamma": 0.0194,
+          "theta_jour": -0.3756,
+          "vega": 0.5003
+        }
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : put 147 exp 2026-12-09",
+      "score": 52.8,
+      "summary": "NVDA : volume 1,227 vs OI 184 (x6.7) sur put 147 (-2.9% du spot), ~0.56M$ de prime — flux baissier (ou couverture)",
+      "details": {
+        "expiry": "2026-12-09",
+        "dte": 6,
+        "side": "put",
+        "strike": 147.0,
+        "volume": 1227,
+        "open_interest": 184,
+        "ratio_vol_oi": 6.67,
+        "premium_flow_usd": 558285
+      }
+    },
+    {
+      "ticker": "PBR",
+      "kind": "skew_peur",
+      "strategy": "Vendre des put spreads (la protection est surpayée) ou prudence sur le titre",
+      "score": 52.7,
+      "summary": "PBR : skew extrême, puts -5% à 53% vs calls +5% à 32% (+21.1 pts) — le marché paie très cher la peur",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "put_iv": 0.5273,
+        "call_iv": 0.3164,
+        "skew_pts": 21.1
+      }
+    },
+    {
+      "ticker": "SPY",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : call 736 exp 2026-12-08",
+      "score": 52.6,
+      "summary": "SPY : volume 1,453 vs OI 244 (x6.0) sur call 736 (-0.4% du spot), ~0.77M$ de prime — flux haussier",
+      "details": {
+        "expiry": "2026-12-08",
+        "dte": 5,
+        "side": "call",
+        "strike": 736.0,
+        "volume": 1453,
+        "open_interest": 244,
+        "ratio_vol_oi": 5.95,
+        "premium_flow_usd": 770090
+      }
+    },
+    {
+      "ticker": "QQQ",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : put 654 exp 2026-12-18",
+      "score": 52.5,
+      "summary": "QQQ : volume 2,009 vs OI 428 (x4.7) sur put 654 (-2.9% du spot), ~1.64M$ de prime — flux baissier (ou couverture)",
+      "details": {
+        "expiry": "2026-12-18",
+        "dte": 15,
+        "side": "put",
+        "strike": 654.0,
+        "volume": 2009,
+        "open_interest": 428,
+        "ratio_vol_oi": 4.69,
+        "premium_flow_usd": 1637335
+      }
+    },
+    {
+      "ticker": "SPY",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : put 737 exp 2026-12-08",
+      "score": 52.1,
+      "summary": "SPY : volume 2,485 vs OI 519 (x4.8) sur put 737 (-0.2% du spot), ~1.39M$ de prime — flux baissier (ou couverture)",
+      "details": {
+        "expiry": "2026-12-08",
+        "dte": 5,
+        "side": "put",
+        "strike": 737.0,
+        "volume": 2485,
+        "open_interest": 519,
+        "ratio_vol_oi": 4.79,
+        "premium_flow_usd": 1391600
+      }
+    },
+    {
+      "ticker": "SNAP",
+      "kind": "options_bon_marche",
+      "strategy": "Achat d'options pas chères : calls/puts longs ou straddle",
+      "score": 51.5,
+      "summary": "SNAP : IV 59% sous la vol réalisée 99% (ratio x0.59) — le marché sous-estime le mouvement",
+      "details": {
+        "iv_atm": 0.5898,
+        "rv_20d": 0.9931,
+        "ratio": 0.59
+      }
+    },
+    {
+      "ticker": "CLF",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put CLF 11 exp 2027-01-15 @ ~0.58$ (capital requis 1,100$)",
+      "score": 51.3,
+      "summary": "CLF : put 11 (43j, delta 0.31) rapporte ~42% annualisé, prob. de profit ~61%",
+      "details": {
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "strike": 11.0,
+        "mid": 0.58,
+        "bid_vente": 0.56,
+        "commission_incluse": 1.0,
+        "delta": 0.31,
+        "annual_yield": 0.424,
+        "prob_profit": 0.61,
+        "capital_requis": 1100,
+        "greeks": {
+          "delta": 0.3102,
+          "gamma": -0.1428,
+          "theta_jour": 0.0096
+        }
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : call 148 exp 2026-12-09",
+      "score": 50.4,
+      "summary": "NVDA : volume 668 vs OI 108 (x6.2) sur call 148 (-2.3% du spot), ~0.37M$ de prime — flux haussier",
+      "details": {
+        "expiry": "2026-12-09",
+        "dte": 6,
+        "side": "call",
+        "strike": 148.0,
+        "volume": 668,
+        "open_interest": 108,
+        "ratio_vol_oi": 6.19,
+        "premium_flow_usd": 368735
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "kind": "options_bon_marche",
+      "strategy": "Achat d'options pas chères : calls/puts longs ou straddle",
+      "score": 50.3,
+      "summary": "TSLA : IV 46% sous la vol réalisée 75% (ratio x0.61) — le marché sous-estime le mouvement",
+      "details": {
+        "iv_atm": 0.458,
+        "rv_20d": 0.7519,
+        "ratio": 0.61
+      }
+    },
+    {
+      "ticker": "QQQ",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put QQQ 664 exp 2026-12-18 @ ~11.14$ (capital requis 66,400$)",
+      "score": 49.5,
+      "summary": "QQQ : put 664 (15j, delta 0.37) rapporte ~41% annualisé, prob. de profit ~60%",
+      "details": {
+        "expiry": "2026-12-18",
+        "dte": 15,
+        "strike": 664.0,
+        "mid": 11.14,
+        "bid_vente": 11.11,
+        "commission_incluse": 1.0,
+        "delta": 0.37,
+        "annual_yield": 0.407,
+        "prob_profit": 0.6,
+        "capital_requis": 66400,
+        "greeks": {
+          "delta": 0.3743,
+          "gamma": -0.0099,
+          "theta_jour": 0.4498
+        }
+      }
+    },
+    {
+      "ticker": "COIN",
+      "kind": "skew_peur",
+      "strategy": "Vendre des put spreads (la protection est surpayée) ou prudence sur le titre",
+      "score": 47.8,
+      "summary": "COIN : skew extrême, puts -5% à 91% vs calls +5% à 72% (+19.1 pts) — le marché paie très cher la peur",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "put_iv": 0.9111,
+        "call_iv": 0.72,
+        "skew_pts": 19.1
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : call 440 exp 2026-12-09",
+      "score": 47.5,
+      "summary": "TSLA : volume 1,394 vs OI 327 (x4.3) sur call 440 (+3.2% du spot), ~0.63M$ de prime — flux haussier",
+      "details": {
+        "expiry": "2026-12-09",
+        "dte": 6,
+        "side": "call",
+        "strike": 440.0,
+        "volume": 1394,
+        "open_interest": 327,
+        "ratio_vol_oi": 4.26,
+        "premium_flow_usd": 634270
+      }
+    },
+    {
+      "ticker": "INTC",
+      "kind": "options_bon_marche",
+      "strategy": "Achat d'options pas chères : calls/puts longs ou straddle",
+      "score": 47.0,
+      "summary": "INTC : IV 67% sous la vol réalisée 103% (ratio x0.65) — le marché sous-estime le mouvement",
+      "details": {
+        "iv_atm": 0.6674,
+        "rv_20d": 1.0264,
+        "ratio": 0.65
+      }
+    },
+    {
+      "ticker": "AAPL",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : call 347.5 exp 2026-12-09",
+      "score": 46.7,
+      "summary": "AAPL : volume 727 vs OI 139 (x5.2) sur call 347.5 (+0.6% du spot), ~0.24M$ de prime — flux haussier",
+      "details": {
+        "expiry": "2026-12-09",
+        "dte": 6,
+        "side": "call",
+        "strike": 347.5,
+        "volume": 727,
+        "open_interest": 139,
+        "ratio_vol_oi": 5.23,
+        "premium_flow_usd": 236275
+      }
+    },
+    {
+      "ticker": "SNAP",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put SNAP 5 exp 2027-01-15 @ ~0.17$ (capital requis 500$)",
+      "score": 46.6,
+      "summary": "SNAP : put 5 (43j, delta 0.22) rapporte ~27% annualisé, prob. de profit ~71%",
+      "details": {
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "strike": 5.0,
+        "mid": 0.17,
+        "bid_vente": 0.17,
+        "commission_incluse": 1.0,
+        "delta": 0.22,
+        "annual_yield": 0.272,
+        "prob_profit": 0.71,
+        "capital_requis": 500,
+        "greeks": {
+          "delta": 0.2247,
+          "gamma": -0.2625,
+          "theta_jour": 0.0038
+        }
+      }
+    },
+    {
+      "ticker": "PLTR",
+      "kind": "options_bon_marche",
+      "strategy": "Achat d'options pas chères : calls/puts longs ou straddle",
+      "score": 46.3,
+      "summary": "PLTR : IV 50% sous la vol réalisée 75% (ratio x0.66) — le marché sous-estime le mouvement",
+      "details": {
+        "iv_atm": 0.4952,
+        "rv_20d": 0.7522,
+        "ratio": 0.66
+      }
+    },
+    {
+      "ticker": "F",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put F 10.5 exp 2026-12-24 @ ~0.15$ (capital requis 1,050$)",
+      "score": 46.2,
+      "summary": "F : put 10.5 (21j, delta 0.22) rapporte ~23% annualisé, prob. de profit ~75%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 10.5,
+        "mid": 0.15,
+        "bid_vente": 0.15,
+        "commission_incluse": 1.0,
+        "delta": 0.22,
+        "annual_yield": 0.232,
+        "prob_profit": 0.75,
+        "capital_requis": 1050,
+        "greeks": {
+          "delta": 0.2208,
+          "gamma": -0.271,
+          "theta_jour": 0.0074
+        }
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : put 420 exp 2026-12-09",
+      "score": 46.0,
+      "summary": "TSLA : volume 1,342 vs OI 412 (x3.3) sur put 420 (-1.5% du spot), ~1.06M$ de prime — flux baissier (ou couverture)",
+      "details": {
+        "expiry": "2026-12-09",
+        "dte": 6,
+        "side": "put",
+        "strike": 420.0,
+        "volume": 1342,
+        "open_interest": 412,
+        "ratio_vol_oi": 3.26,
+        "premium_flow_usd": 1060180
+      }
+    },
+    {
+      "ticker": "PBR",
+      "kind": "prime_riche",
+      "strategy": "Vente de prime : put cash-secured, covered call ou iron condor",
+      "score": 45.8,
+      "summary": "PBR : IV 59% vs vol réalisée 39% (ratio x1.53) — les options sont chères, avantage au vendeur",
+      "details": {
+        "iv_atm": 0.5894,
+        "rv_20d": 0.3854,
+        "ratio": 1.53
+      }
+    },
+    {
+      "ticker": "AMD",
+      "kind": "skew_peur",
+      "strategy": "Vendre des put spreads (la protection est surpayée) ou prudence sur le titre",
+      "score": 45.7,
+      "summary": "AMD : skew extrême, puts -5% à 76% vs calls +5% à 58% (+18.3 pts) — le marché paie très cher la peur",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "put_iv": 0.7634,
+        "call_iv": 0.5808,
+        "skew_pts": 18.3
+      }
+    },
+    {
+      "ticker": "PBR",
+      "kind": "achat_put",
+      "strategy": "ACHETER put 16 exp 2026-12-24 @ ~0.68$ (67$/contrat, perte max = la prime)",
+      "score": 45.4,
+      "summary": "PBR : 3/4 signaux baisse convergents (flux -74%, momentum -15.7%, RSI 33, skew +1.00) → put 16 (21j) @ 0.68$ — si mouvement 1σ (11.2%) : +95% sur la prime",
+      "details": {
+        "sens": "BAISSE",
+        "side": "put",
+        "strike": 16.0,
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "prime_par_action": 0.68,
+        "cout_par_contrat": 67,
+        "delta": 0.37,
+        "breakeven": 15.32,
+        "mouvement_necessaire": -0.073,
+        "mouvement_attendu_1sigma": -0.112,
+        "gain_si_mouvement_1sigma": 0.95,
+        "prob_profit_a_echeance": 0.27,
+        "score_direction": -0.36,
+        "signaux": {
+          "direction": -0.3624168284946134,
+          "flux": -0.74,
+          "momentum_20j": -0.157,
+          "rsi": 33.0,
+          "breakout": -0.45,
+          "skew": 1.0
+        },
+        "iv_contrat": 0.577,
+        "vol_realisee": 0.385,
+        "spot": 16.53
+      }
+    },
+    {
+      "ticker": "BAC",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : put 41 exp 2027-01-15",
+      "score": 44.5,
+      "summary": "BAC : volume 11,963 vs OI 3,127 (x3.8) sur put 41 (-13.8% du spot), ~0.41M$ de prime — flux baissier (ou couverture)",
+      "details": {
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "side": "put",
+        "strike": 41.0,
+        "volume": 11963,
+        "open_interest": 3127,
+        "ratio_vol_oi": 3.83,
+        "premium_flow_usd": 406742
+      }
+    },
+    {
+      "ticker": "BAC",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put BAC 46 exp 2026-12-24 @ ~0.79$ (capital requis 4,600$)",
+      "score": 43.9,
+      "summary": "BAC : put 46 (21j, delta 0.31) rapporte ~28% annualisé, prob. de profit ~66%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 46.0,
+        "mid": 0.79,
+        "bid_vente": 0.74,
+        "commission_incluse": 1.0,
+        "delta": 0.31,
+        "annual_yield": 0.276,
+        "prob_profit": 0.66,
+        "capital_requis": 4600,
+        "greeks": {
+          "delta": 0.3107,
+          "gamma": -0.0948,
+          "theta_jour": 0.0294
+        }
+      }
+    },
+    {
+      "ticker": "T",
+      "kind": "prime_riche",
+      "strategy": "Vente de prime : put cash-secured, covered call ou iron condor",
+      "score": 43.8,
+      "summary": "T : IV 25% vs vol réalisée 17% (ratio x1.50) — les options sont chères, avantage au vendeur",
+      "details": {
+        "iv_atm": 0.2542,
+        "rv_20d": 0.1698,
+        "ratio": 1.5
+      }
+    },
+    {
+      "ticker": "COIN",
+      "kind": "activite_inhabituelle",
+      "strategy": "Surveiller / suivre le flux : call 110 exp 2026-12-11",
+      "score": 43.8,
+      "summary": "COIN : volume 1,675 vs OI 427 (x3.9) sur call 110 (+8.7% du spot), ~0.30M$ de prime — flux haussier",
+      "details": {
+        "expiry": "2026-12-11",
+        "dte": 8,
+        "side": "call",
+        "strike": 110.0,
+        "volume": 1675,
+        "open_interest": 427,
+        "ratio_vol_oi": 3.92,
+        "premium_flow_usd": 301500
+      }
+    },
+    {
+      "ticker": "LCID",
+      "kind": "achat_put",
+      "strategy": "ACHETER put 3 exp 2026-12-24 @ ~0.49$ (49$/contrat, perte max = la prime)",
+      "score": 43.7,
+      "summary": "LCID : 3/4 signaux baisse convergents (flux -60%, momentum -17.1%, RSI 44, skew +1.00) → put 3 (21j) @ 0.49$ — si mouvement 1σ (26.0%) : +88% sur la prime",
+      "details": {
+        "sens": "BAISSE",
+        "side": "put",
+        "strike": 3.0,
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "prime_par_action": 0.49,
+        "cout_par_contrat": 49,
+        "delta": 0.52,
+        "breakeven": 2.5,
+        "mouvement_necessaire": -0.104,
+        "mouvement_attendu_1sigma": -0.26,
+        "gain_si_mouvement_1sigma": 0.88,
+        "prob_profit_a_echeance": 0.39,
+        "score_direction": -0.34,
+        "signaux": {
+          "direction": -0.33811646680020807,
+          "flux": -0.6,
+          "momentum_20j": -0.171,
+          "rsi": 44.0,
+          "breakout": -0.54,
+          "skew": 1.0
+        },
+        "iv_contrat": 1.359,
+        "vol_realisee": 1.06,
+        "spot": 2.8
+      }
+    },
+    {
+      "ticker": "CCL",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put CCL 28 exp 2027-01-15 @ ~1.29$ (capital requis 2,800$)",
+      "score": 42.9,
+      "summary": "CCL : put 28 (43j, delta 0.35) rapporte ~33% annualisé, prob. de profit ~58%",
+      "details": {
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "strike": 28.0,
+        "mid": 1.29,
+        "bid_vente": 1.1,
+        "commission_incluse": 1.0,
+        "delta": 0.35,
+        "annual_yield": 0.33,
+        "prob_profit": 0.58,
+        "capital_requis": 2800,
+        "greeks": {
+          "delta": 0.3532,
+          "gamma": -0.0705,
+          "theta_jour": 0.0213
+        }
+      }
+    },
+    {
+      "ticker": "SPY",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put SPY 731 exp 2026-12-18 @ ~8.21$ (capital requis 73,100$)",
+      "score": 41.2,
+      "summary": "SPY : put 731 (15j, delta 0.37) rapporte ~27% annualisé, prob. de profit ~62%",
+      "details": {
+        "expiry": "2026-12-18",
+        "dte": 15,
+        "strike": 731.0,
+        "mid": 8.21,
+        "bid_vente": 8.18,
+        "commission_incluse": 1.0,
+        "delta": 0.37,
+        "annual_yield": 0.272,
+        "prob_profit": 0.62,
+        "capital_requis": 73100,
+        "greeks": {
+          "delta": 0.3679,
+          "gamma": -0.0132,
+          "theta_jour": 0.3235
+        }
+      }
+    },
+    {
+      "ticker": "AMD",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 490 + ACHETER put 490 exp 2026-12-24 (débit ~64.33$)",
+      "score": 41.1,
+      "summary": "AMD : straddle acheté 490/490 exp 2026-12-24 (21j) — débit 64.33$, risque max 64.33$, POP 61%, EV prudent +30.09$/action, gain max -100% du risque en 21j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 490",
+          "ACHETER put 490"
+        ],
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "credit_par_action": -64.33,
+        "risque_max_par_action": 64.33,
+        "prob_profit": 0.612,
+        "esperance_gain_EV": 36.538,
+        "edge_par_risque": 0.568,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -17.381,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 489.09,
+        "vol_estimee": 1.081,
+        "iv_atm": 0.672,
+        "ev_prudent_apres_frais": 30.086,
+        "greeks": {
+          "delta": 0.1054,
+          "gamma": 0.0062,
+          "theta_jour": -2.382,
+          "vega": 0.9279
+        }
+      }
+    },
+    {
+      "ticker": "AAPL",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put AAPL 340 exp 2026-12-24 @ ~5.40$ (capital requis 34,000$)",
+      "score": 41.0,
+      "summary": "AAPL : put 340 (21j, delta 0.36) rapporte ~27% annualisé, prob. de profit ~62%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 340.0,
+        "mid": 5.4,
+        "bid_vente": 5.25,
+        "commission_incluse": 1.0,
+        "delta": 0.36,
+        "annual_yield": 0.268,
+        "prob_profit": 0.62,
+        "capital_requis": 34000,
+        "greeks": {
+          "delta": 0.3625,
+          "gamma": -0.019,
+          "theta_jour": 0.1597
+        }
+      }
+    },
+    {
+      "ticker": "AGNC",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put AGNC 7.5 exp 2026-12-24 @ ~0.14$ (capital requis 750$)",
+      "score": 40.7,
+      "summary": "AGNC : put 7.5 (21j, delta 0.34) rapporte ~26% annualisé, prob. de profit ~63%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 7.5,
+        "mid": 0.14,
+        "bid_vente": 0.12,
+        "commission_incluse": 1.0,
+        "delta": 0.34,
+        "annual_yield": 0.255,
+        "prob_profit": 0.63,
+        "capital_requis": 750,
+        "greeks": {
+          "delta": 0.336,
+          "gamma": -0.573,
+          "theta_jour": 0.0052
+        }
+      }
+    },
+    {
+      "ticker": "T",
+      "kind": "put_cash_secured",
+      "strategy": "Vendre put T 22.5 exp 2026-12-24 @ ~0.27$ (capital requis 2,250$)",
+      "score": 38.8,
+      "summary": "T : put 22.5 (21j, delta 0.3) rapporte ~18% annualisé, prob. de profit ~68%",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "strike": 22.5,
+        "mid": 0.27,
+        "bid_vente": 0.25,
+        "commission_incluse": 1.0,
+        "delta": 0.3,
+        "annual_yield": 0.185,
+        "prob_profit": 0.68,
+        "capital_requis": 2250,
+        "greeks": {
+          "delta": 0.2992,
+          "gamma": -0.2609,
+          "theta_jour": 0.0101
+        }
+      }
+    },
+    {
+      "ticker": "TLRY",
+      "kind": "skew_peur",
+      "strategy": "Vendre des put spreads (la protection est surpayée) ou prudence sur le titre",
+      "score": 37.1,
+      "summary": "TLRY : skew extrême, puts -5% à 99% vs calls +5% à 84% (+14.8 pts) — le marché paie très cher la peur",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "put_iv": 0.9922,
+        "call_iv": 0.8438,
+        "skew_pts": 14.8
+      }
+    },
+    {
+      "ticker": "CLF",
+      "kind": "options_bon_marche",
+      "strategy": "Achat d'options pas chères : calls/puts longs ou straddle",
+      "score": 36.3,
+      "summary": "CLF : IV 61% sous la vol réalisée 78% (ratio x0.78) — le marché sous-estime le mouvement",
+      "details": {
+        "iv_atm": 0.6104,
+        "rv_20d": 0.7786,
+        "ratio": 0.78
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "kind": "skew_peur",
+      "strategy": "Vendre des put spreads (la protection est surpayée) ou prudence sur le titre",
+      "score": 36.2,
+      "summary": "NVDA : skew extrême, puts -5% à 65% vs calls +5% à 50% (+14.5 pts) — le marché paie très cher la peur",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "put_iv": 0.6494,
+        "call_iv": 0.5048,
+        "skew_pts": 14.5
+      }
+    },
+    {
+      "ticker": "LCID",
+      "kind": "skew_peur",
+      "strategy": "Vendre des put spreads (la protection est surpayée) ou prudence sur le titre",
+      "score": 33.2,
+      "summary": "LCID : skew extrême, puts -5% à 102% vs calls +5% à 88% (+13.3 pts) — le marché paie très cher la peur",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "put_iv": 1.0156,
+        "call_iv": 0.8828,
+        "skew_pts": 13.3
+      }
+    },
+    {
+      "ticker": "PLUG",
+      "kind": "skew_peur",
+      "strategy": "Vendre des put spreads (la protection est surpayée) ou prudence sur le titre",
+      "score": 31.2,
+      "summary": "PLUG : skew extrême, puts -5% à 97% vs calls +5% à 84% (+12.5 pts) — le marché paie très cher la peur",
+      "details": {
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "put_iv": 0.9688,
+        "call_iv": 0.8438,
+        "skew_pts": 12.5
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 425 + ACHETER put 425 exp 2026-12-24 (débit ~37.60$)",
+      "score": 0.0,
+      "summary": "TSLA : straddle acheté 425/425 exp 2026-12-24 (21j) — débit 37.60$, risque max 37.60$, POP 56%, EV prudent +10.24$/action, gain max -100% du risque en 21j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 425",
+          "ACHETER put 425"
+        ],
+        "expiry": "2026-12-24",
+        "dte": 21,
+        "credit_par_action": -37.6,
+        "risque_max_par_action": 37.6,
+        "prob_profit": 0.56,
+        "esperance_gain_EV": 14.016,
+        "edge_par_risque": 0.373,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -17.381,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 426.52,
+        "vol_estimee": 0.634,
+        "iv_atm": 0.458,
+        "ev_prudent_apres_frais": 10.236,
+        "greeks": {
+          "delta": 0.0928,
+          "gamma": 0.0122,
+          "theta_jour": -1.2231,
+          "vega": 0.8108
+        }
+      }
+    },
+    {
+      "ticker": "META",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 635 + ACHETER put 635 exp 2027-01-15 (débit ~67.60$)",
+      "score": 0.0,
+      "summary": "META : straddle acheté 635/635 exp 2027-01-15 (43j) — débit 67.60$, risque max 67.60$, POP 50%, EV prudent +4.84$/action, gain max -100% du risque en 43j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 635",
+          "ACHETER put 635"
+        ],
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "credit_par_action": -67.6,
+        "risque_max_par_action": 67.6,
+        "prob_profit": 0.496,
+        "esperance_gain_EV": 11.62,
+        "edge_par_risque": 0.172,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -8.488,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 635.42,
+        "vol_estimee": 0.457,
+        "iv_atm": 0.405,
+        "ev_prudent_apres_frais": 4.84,
+        "greeks": {
+          "delta": 0.0927,
+          "gamma": 0.008,
+          "theta_jour": -0.9154,
+          "vega": 1.7284
+        }
+      }
+    },
+    {
+      "ticker": "SPY",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 739 + ACHETER put 739 exp 2026-12-18 (débit ~19.70$)",
+      "score": 0.0,
+      "summary": "SPY : straddle acheté 739/739 exp 2026-12-18 (15j) — débit 19.70$, risque max 19.70$, POP 60%, EV prudent +8.62$/action, gain max -100% du risque en 15j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 739",
+          "ACHETER put 739"
+        ],
+        "expiry": "2026-12-18",
+        "dte": 15,
+        "credit_par_action": -19.7,
+        "risque_max_par_action": 19.7,
+        "prob_profit": 0.604,
+        "esperance_gain_EV": 10.608,
+        "edge_par_risque": 0.538,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -24.333,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 738.66,
+        "vol_estimee": 0.254,
+        "iv_atm": 0.161,
+        "ev_prudent_apres_frais": 8.618,
+        "greeks": {
+          "delta": 0.0421,
+          "gamma": 0.021,
+          "theta_jour": -1.0094,
+          "vega": 1.1931
+        }
+      }
+    },
+    {
+      "ticker": "QQQ",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 674 + ACHETER put 674 exp 2026-12-18 (débit ~27.17$)",
+      "score": 0.0,
+      "summary": "QQQ : straddle acheté 674/674 exp 2026-12-18 (15j) — débit 27.17$, risque max 27.17$, POP 61%, EV prudent +12.24$/action, gain max -100% du risque en 15j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 674",
+          "ACHETER put 674"
+        ],
+        "expiry": "2026-12-18",
+        "dte": 15,
+        "credit_par_action": -27.17,
+        "risque_max_par_action": 27.17,
+        "prob_profit": 0.607,
+        "esperance_gain_EV": 14.976,
+        "edge_par_risque": 0.551,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -24.333,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 673.83,
+        "vol_estimee": 0.387,
+        "iv_atm": 0.242,
+        "ev_prudent_apres_frais": 12.239,
+        "greeks": {
+          "delta": 0.0475,
+          "gamma": 0.0151,
+          "theta_jour": -1.4023,
+          "vega": 1.088
+        }
+      }
+    },
+    {
+      "ticker": "PLTR",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 182.5 + ACHETER put 182.5 exp 2026-12-11 (débit ~11.68$)",
+      "score": 0.0,
+      "summary": "PLTR : straddle acheté 182.5/182.5 exp 2026-12-11 (8j) — débit 11.68$, risque max 11.68$, POP 51%, EV prudent +1.21$/action, gain max -100% du risque en 8j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 182.5",
+          "ACHETER put 182.5"
+        ],
+        "expiry": "2026-12-11",
+        "dte": 8,
+        "credit_par_action": -11.68,
+        "risque_max_par_action": 11.68,
+        "prob_profit": 0.506,
+        "esperance_gain_EV": 2.398,
+        "edge_par_risque": 0.205,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -45.625,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 183.67,
+        "vol_estimee": 0.649,
+        "iv_atm": 0.495,
+        "ev_prudent_apres_frais": 1.21,
+        "greeks": {
+          "delta": 0.0991,
+          "gamma": 0.0448,
+          "theta_jour": -0.8742,
+          "vega": 0.2153
+        }
+      }
+    },
+    {
+      "ticker": "MARA",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 6 + ACHETER put 6 exp 2027-01-15 (débit ~1.61$)",
+      "score": 0.0,
+      "summary": "MARA : straddle acheté 6/6 exp 2027-01-15 (43j) — débit 1.61$, risque max 1.61$, POP 49%, EV prudent +0.10$/action, gain max -100% du risque en 43j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 6",
+          "ACHETER put 6"
+        ],
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "credit_par_action": -1.61,
+        "risque_max_par_action": 1.61,
+        "prob_profit": 0.486,
+        "esperance_gain_EV": 0.278,
+        "edge_par_risque": 0.172,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -8.488,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 6.1,
+        "vol_estimee": 1.151,
+        "iv_atm": 1.018,
+        "ev_prudent_apres_frais": 0.096,
+        "greeks": {
+          "delta": 0.1994,
+          "gamma": 0.3207,
+          "theta_jour": -0.0216,
+          "vega": 0.0162
+        }
+      }
+    },
+    {
+      "ticker": "INTC",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 63 + ACHETER put 63 exp 2026-12-11 (débit ~5.55$)",
+      "score": 0.0,
+      "summary": "INTC : straddle acheté 63/63 exp 2026-12-11 (8j) — débit 5.55$, risque max 5.55$, POP 50%, EV prudent +0.45$/action, gain max -100% du risque en 8j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 63",
+          "ACHETER put 63"
+        ],
+        "expiry": "2026-12-11",
+        "dte": 8,
+        "credit_par_action": -5.55,
+        "risque_max_par_action": 5.55,
+        "prob_profit": 0.499,
+        "esperance_gain_EV": 1.029,
+        "edge_par_risque": 0.185,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -45.625,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 63.31,
+        "vol_estimee": 0.883,
+        "iv_atm": 0.667,
+        "ev_prudent_apres_frais": 0.454,
+        "greeks": {
+          "delta": 0.0879,
+          "gamma": 0.0958,
+          "theta_jour": -0.41,
+          "vega": 0.0743
+        }
+      }
+    },
+    {
+      "ticker": "SNAP",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 5.5 + ACHETER put 5.5 exp 2026-12-11 (débit ~0.44$)",
+      "score": 0.0,
+      "summary": "SNAP : straddle acheté 5.5/5.5 exp 2026-12-11 (8j) — débit 0.44$, risque max 0.44$, POP 53%, EV prudent +0.07$/action, gain max -100% du risque en 8j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 5.5",
+          "ACHETER put 5.5"
+        ],
+        "expiry": "2026-12-11",
+        "dte": 8,
+        "credit_par_action": -0.44,
+        "risque_max_par_action": 0.44,
+        "prob_profit": 0.53,
+        "esperance_gain_EV": 0.132,
+        "edge_par_risque": 0.304,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -45.625,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 5.68,
+        "vol_estimee": 0.832,
+        "iv_atm": 0.59,
+        "ev_prudent_apres_frais": 0.069,
+        "greeks": {
+          "delta": 0.254,
+          "gamma": 1.0833,
+          "theta_jour": -0.0332,
+          "vega": 0.0064
+        }
+      }
+    },
+    {
+      "ticker": "CLF",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 12 + ACHETER put 12 exp 2027-01-15 (débit ~1.96$)",
+      "score": 0.0,
+      "summary": "CLF : straddle acheté 12/12 exp 2027-01-15 (43j) — débit 1.96$, risque max 1.96$, POP 50%, EV prudent +0.14$/action, gain max -100% du risque en 43j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 12",
+          "ACHETER put 12"
+        ],
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "credit_par_action": -1.96,
+        "risque_max_par_action": 1.96,
+        "prob_profit": 0.503,
+        "esperance_gain_EV": 0.359,
+        "edge_par_risque": 0.183,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -8.488,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 11.87,
+        "vol_estimee": 0.711,
+        "iv_atm": 0.61,
+        "ev_prudent_apres_frais": 0.143,
+        "greeks": {
+          "delta": 0.079,
+          "gamma": 0.274,
+          "theta_jour": -0.0266,
+          "vega": 0.0323
+        }
+      }
+    },
+    {
+      "ticker": "CCL",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 29.5 + ACHETER put 29.5 exp 2026-12-11 (débit ~1.60$)",
+      "score": 0.0,
+      "summary": "CCL : straddle acheté 29.5/29.5 exp 2026-12-11 (8j) — débit 1.60$, risque max 1.60$, POP 49%, EV prudent +0.07$/action, gain max -100% du risque en 8j",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 29.5",
+          "ACHETER put 29.5"
+        ],
+        "expiry": "2026-12-11",
+        "dte": 8,
+        "credit_par_action": -1.6,
+        "risque_max_par_action": 1.6,
+        "prob_profit": 0.491,
+        "esperance_gain_EV": 0.245,
+        "edge_par_risque": 0.153,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -45.625,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 29.33,
+        "vol_estimee": 0.53,
+        "iv_atm": 0.597,
+        "ev_prudent_apres_frais": 0.065,
+        "greeks": {
+          "delta": -0.0191,
+          "gamma": 0.3464,
+          "theta_jour": -0.1145,
+          "vega": 0.0346
+        }
+      }
+    },
+    {
+      "ticker": "CCL",
+      "kind": "strategie_optimale",
+      "strategy": "ACHETER call 29 + ACHETER put 29 exp 2027-01-15 (débit ~3.59$)",
+      "score": 0.0,
+      "summary": "CCL : straddle acheté 29/29 exp 2027-01-15 (43j) — débit 3.59$, risque max 3.59$, POP 49%, EV prudent +0.27$/action, gain max -100% du risque en 43j [ATTENTION : earnings avant l'expiration]",
+      "details": {
+        "strategie": "straddle acheté",
+        "jambes": [
+          "ACHETER call 29",
+          "ACHETER put 29"
+        ],
+        "expiry": "2027-01-15",
+        "dte": 43,
+        "credit_par_action": -3.59,
+        "risque_max_par_action": 3.59,
+        "prob_profit": 0.494,
+        "esperance_gain_EV": 0.647,
+        "edge_par_risque": 0.18,
+        "ratio_gain_risque": -1.0,
+        "rendement_annualise": -8.488,
+        "kelly_pleine": 0.0,
+        "demi_kelly_conseillee": 0.0,
+        "spot": 29.33,
+        "vol_estimee": 0.53,
+        "iv_atm": 0.597,
+        "ev_prudent_apres_frais": 0.268,
+        "greeks": {
+          "delta": 0.1439,
+          "gamma": 0.147,
+          "theta_jour": -0.0487,
+          "vega": 0.079
+        },
+        "attention_earnings": "résultats dans 15j, avant l'expiration — risque de gap"
+      }
+    }
+  ]
+}
